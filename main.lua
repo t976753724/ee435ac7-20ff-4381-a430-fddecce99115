@@ -1,5 +1,5 @@
 --adb打开抖音
-device.run_adb('am start com.ss.android.ugc.aweme/.main.MainActivity')
+device.start_app('com.ss.android.ugc.aweme',true)
 sleep(3000)  -- 等待抖音启动
 
 
